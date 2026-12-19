@@ -12,7 +12,7 @@ images from public links, so they live here.
 ```
 rupees/     green, blue, red, purple, silver, gold, rupoor, gold-shine.gif
 breakpot/   pot, restock.jpg
-engrams/    zelda, zelda-exotic, destiny, destiny-exotic, majora, donkey-kong, mario, mystery
+engrams/    zelda, destiny, majora, donkey-kong, mario, mystery
 events/     cayde.jpg, birthday.jpg, dennis.gif
 items/      wallet
 branding/   makobot.png (the Unraid icon), makobot.svg
