@@ -11,11 +11,11 @@ images from public links, so they live here.
 
 ```
 rupees/     green, blue, red, purple, silver, gold, rupoor, gold-shine.gif
-breakpot/   pot, restock.jpg
+breakpot/   restock.jpg
 engrams/    zelda, destiny, majora, donkey-kong, mario, mystery
 events/     cayde.jpg, birthday.jpg, dennis.gif
 items/      wallet
-branding/   makobot.png (the Unraid icon), makobot.svg
+branding/   makobot.png (the Unraid icon)
 unraid/     makobot.xml (Unraid template)
 ```
 
