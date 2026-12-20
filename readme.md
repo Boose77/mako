@@ -15,6 +15,7 @@ breakpot/   restock.jpg
 engrams/    zelda, destiny, majora, donkey-kong, mario, mystery
 events/     cayde.jpg, birthday.jpg, dennis.gif
 items/      wallet
+trivia/     rupees.gif (the trivia card picture)
 branding/   makobot.png (the Unraid icon)
 unraid/     makobot.xml (Unraid template)
 ```
